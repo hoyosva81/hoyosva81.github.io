@@ -1,0 +1,6 @@
+# El CV no se publica: se envía por correo a pedido
+assets/cv/
+*.pdf
+# Notas internas de trabajo: el repositorio es público
+PRODUCT.md
+DESIGN.md

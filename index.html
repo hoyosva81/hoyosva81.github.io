@@ -1,0 +1,138 @@
+<!doctype html>
+<html lang="es" data-raiz="">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Emilio Hoyos · SIG, gestión del riesgo y territorio</title>
+  <meta name="description" content="Emilio Hoyos, ingeniero forestal y especialista en SIG, trabaja en gestión del riesgo, ordenamiento territorial y licenciamiento ambiental: análisis espacial, visores web en ArcGIS y scripts en Python.">
+  <link rel="alternate" hreflang="es" href="https://hoyosva81.github.io/">
+  <link rel="alternate" hreflang="en" href="https://hoyosva81.github.io/en/">
+  <meta property="og:type" content="website">
+  <meta property="og:title" content="Emilio Hoyos · Análisis espacial y aplicaciones web para riesgo, territorio y ambiente">
+  <meta property="og:description" content="Movimientos en masa, volcanes de lodo, ordenamiento territorial, licenciamiento ambiental y visores en ArcGIS Online.">
+  <meta property="og:image" content="https://hoyosva81.github.io/assets/img/portada-og.jpg">
+  <meta property="og:locale" content="es_CO">
+  <meta name="theme-color" content="#16293c">
+  <link rel="icon" href="assets/img/favicon.svg" type="image/svg+xml">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Montserrat:wght@600;700&family=Source+Sans+3:wght@400;600&display=swap">
+  <link rel="stylesheet" href="assets/css/estilo.css">
+  <script src="assets/js/main.js" defer></script>
+</head>
+<body id="inicio">
+  <a class="saltar" href="#contenido">Saltar al contenido</a>
+
+  <header class="cabecera">
+    <nav class="contenedor" aria-label="Principal">
+      <a class="marca" href="#inicio">Emilio Hoyos</a>
+      <button class="boton-menu" aria-expanded="false" aria-controls="menu">Menú</button>
+      <ul class="menu" id="menu">
+        <li><a href="#sobre">Sobre mí</a></li>
+        <li><a href="#portafolio">Portafolio</a></li>
+        <li><a href="#experiencia">Experiencia</a></li>
+        <li><a href="#contacto">Contacto</a></li>
+        <li><a class="idioma" href="en/" hreflang="en" lang="en">English</a></li>
+      </ul>
+    </nav>
+  </header>
+
+  <main id="contenido">
+    <div class="portada">
+      <picture>
+        <source media="(max-width: 760px)" srcset="assets/img/portada-movil.jpg">
+        <img src="assets/img/portada.jpg" width="2000" height="1125" fetchpriority="high" alt="Ladera del volcán de lodo Alto de Mulatos vista en 3D, con la probabilidad de paso del flujo en azul y el depósito delineado en naranja">
+      </picture>
+      <div class="presentacion">
+        <h1>Emilio Hoyos</h1>
+        <p class="oficio">Ingeniero forestal y especialista en SIG</p>
+        <p class="frase">Trabajo en gestión del riesgo, ordenamiento territorial y licenciamiento ambiental. Hago los análisis y, cuando hace falta, también el visor, el tablero o el script para repetirlos.</p>
+        <a class="boton principal" href="#portafolio">Ver portafolio</a>
+      </div>
+    </div>
+    <div class="pie-imagen"><p class="contenedor">Volcán de lodo Alto de Mulatos, Urabá. En azul, probabilidad de paso del flujo según el modelo; en naranja, el depósito cartografiado.</p></div>
+
+    <section class="seccion" id="sobre" aria-labelledby="t-sobre">
+      <div class="contenedor sobre">
+        <div class="texto">
+          <h2 id="t-sobre">Sobre mí</h2>
+          <img class="foto" src="assets/img/foto.jpg" width="200" height="200" alt="Emilio Hoyos">
+          <p>Soy ingeniero forestal de la Universidad Nacional y especialista en SIG. Llevo más de 15 años como profesional y consultor SIG, en el sector público y en el privado.</p>
+          <p>En los últimos años me he concentrado en amenazas naturales (movimientos en masa, volcanes de lodo, deformación del terreno con InSAR) y en análisis de población y proximidad para decidir dónde hacen falta servicios.</p>
+          <p>También he trabajado en ordenamiento territorial, con cartografía para un PBOT y para planes parciales, y en licenciamiento ambiental, armando las bases de datos geográficas que pide la ANLA.</p>
+          <p>Muchas veces un análisis termina en un PDF o en un mapa impreso que después es difícil actualizar. Por eso intento dejar el proceso automatizado y una aplicación que otros puedan consultar.</p>
+          <p>La hoja de vida no está publicada aquí. Si la necesitas, <a href="mailto:ejhoyos@unal.edu.co?subject=Solicitud%20de%20hoja%20de%20vida">pídemela por correo</a>.</p>
+        </div>
+        <div class="areas">
+          <div>
+            <h3>Análisis espacial</h3>
+            <p>Amenaza, vulnerabilidad y riesgo por movimientos en masa, deformación del terreno y flujos de volcanes de lodo. En los del Urabá, la probabilidad de paso del flujo sale de simular 300 trayectorias por boca.</p>
+            <p class="herramientas">ArcGIS Pro · QGIS · PostgreSQL · Flow-Py · InSAR · LiDAR</p>
+          </div>
+          <div>
+            <h3>Desarrollo</h3>
+            <p>Visores y tableros en ArcGIS Online. Cuando los widgets que trae Experience Builder no alcanzan, programo uno propio.</p>
+            <p class="herramientas">Experience Builder · React · TypeScript · Arcade</p>
+          </div>
+          <div>
+            <h3>Automatización</h3>
+            <p>Si un proceso se va a repetir, lo escribo en Python. En la aplicación 3D de volcanes de lodo, agregar un volcán es ponerlo en una lista y volver a correr el script.</p>
+            <p class="herramientas">Python · arcpy · numpy · networkx · ArcGIS API for Python</p>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section class="seccion clara" id="portafolio" aria-labelledby="t-portafolio">
+      <div class="contenedor">
+        <h2 id="t-portafolio">Portafolio</h2>
+        <p class="entrada">Dos de estos trabajos están publicados y se abren sin cuenta. Los demás son de uso interno, así que aquí solo los describo.</p>
+        <div class="filtros" role="group" aria-label="Filtrar trabajos por tema">
+          <button data-tema="" aria-pressed="true">Todos</button>
+          <button data-tema="3d" aria-pressed="false">3D</button>
+          <button data-tema="tableros" aria-pressed="false">Tableros</button>
+          <button data-tema="apps" aria-pressed="false">Aplicaciones web</button>
+          <button data-tema="analisis" aria-pressed="false">Análisis</button>
+          <button data-tema="territorio" aria-pressed="false">Territorio y ambiente</button>
+        </div>
+        <p class="oculto-visual" id="estado-filtro" role="status"></p>
+        <ul class="galeria" id="lista-proyectos">
+          <li>Cargando trabajos…</li>
+        </ul>
+        <noscript><p>Activa JavaScript para ver la lista de trabajos.</p></noscript>
+      </div>
+    </section>
+
+    <section class="seccion" id="experiencia" aria-labelledby="t-experiencia">
+      <div class="contenedor">
+        <h2 id="t-experiencia">Experiencia</h2>
+        <dl class="lista">
+          <div><dt>Universidad EAFIT</dt><dd>Amenaza por diapirismo de lodo en Urabá: simulación de flujos, corrección de modelos de elevación, validación con datos de campo y publicación en geoportal. Antes, como consultor SIG, migración a MAGNA-SIRGAS 2018 Origen Nacional en proyectos de geología y modelos de alcance (runout) de movimientos en masa con Flow-Py.</dd></div>
+          <div><dt>Institución Universitaria Pascual Bravo</dt><dd>Proyección de demanda a 2035, análisis de proximidad y agrupación de sedes, y un tablero para priorizar barrios que se validó en campo.</dd></div>
+          <div><dt>Universidad Nacional de Colombia</dt><dd>Análisis SIG para proyectos de licenciamiento ambiental (ANLA).</dd></div>
+          <div><dt>Instituto Tecnológico Metropolitano (ITM)</dt><dd>Análisis geográfico y apoyo ambiental en procesos de contratación y convenios.</dd></div>
+          <div><dt>Reforestadora Integral de Antioquia</dt><dd>SIG para la gestión ambiental y forestal de la empresa.</dd></div>
+        </dl>
+        <h2 class="formacion">Formación</h2>
+        <dl class="lista">
+          <div><dt>Especialización en SIG</dt><dd>Universidad de San Buenaventura, 2009. Después cursé cuatro semestres de la maestría en Geoinformática, sin grado.</dd></div>
+          <div><dt>Ingeniería Forestal</dt><dd>Universidad Nacional de Colombia, 2006. Tarjeta profesional vigente.</dd></div>
+        </dl>
+      </div>
+    </section>
+  </main>
+
+  <footer class="contacto" id="contacto" aria-labelledby="t-contacto">
+    <div class="contenedor">
+      <h2 id="t-contacto">Contacto</h2>
+      <p class="entrada">Si tienes un proyecto de gestión del riesgo, ordenamiento o licenciamiento, cuéntame qué datos hay y qué necesitas. Te respondo por correo.</p>
+      <div class="acciones">
+        <a class="boton principal" href="mailto:ejhoyos@unal.edu.co?subject=Propuesta%20de%20proyecto%20SIG">Escribir un correo</a>
+        <a class="boton borde" href="https://www.linkedin.com/in/TU-PERFIL" target="_blank" rel="noopener">LinkedIn</a>
+        <a class="boton borde" href="https://github.com/hoyosva81" target="_blank" rel="noopener">GitHub</a>
+      </div>
+      <p class="creditos">© <span id="anio-actual">2026</span> Emilio Hoyos. Mapas base e imágenes satelitales: Esri y sus colaboradores.</p>
+    </div>
+  </footer>
+</body>
+</html>

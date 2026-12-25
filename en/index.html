@@ -1,0 +1,138 @@
+<!doctype html>
+<html lang="en" data-raiz="../">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Emilio Hoyos · GIS, disaster risk and land-use planning</title>
+  <meta name="description" content="Emilio Hoyos, forestry engineer and GIS specialist, works in disaster risk management, land-use planning and environmental licensing: spatial analysis, ArcGIS web viewers and Python scripts.">
+  <link rel="alternate" hreflang="es" href="https://hoyosva81.github.io/">
+  <link rel="alternate" hreflang="en" href="https://hoyosva81.github.io/en/">
+  <meta property="og:type" content="website">
+  <meta property="og:title" content="Emilio Hoyos · Spatial analysis and web apps for risk, planning and environment">
+  <meta property="og:description" content="Landslides, mud volcanoes, land-use planning, environmental licensing and viewers in ArcGIS Online.">
+  <meta property="og:image" content="https://hoyosva81.github.io/assets/img/portada-og.jpg">
+  <meta property="og:locale" content="en_US">
+  <meta name="theme-color" content="#16293c">
+  <link rel="icon" href="../assets/img/favicon.svg" type="image/svg+xml">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Montserrat:wght@600;700&family=Source+Sans+3:wght@400;600&display=swap">
+  <link rel="stylesheet" href="../assets/css/estilo.css">
+  <script src="../assets/js/main.js" defer></script>
+</head>
+<body id="inicio">
+  <a class="saltar" href="#contenido">Skip to content</a>
+
+  <header class="cabecera">
+    <nav class="contenedor" aria-label="Main">
+      <a class="marca" href="#inicio">Emilio Hoyos</a>
+      <button class="boton-menu" aria-expanded="false" aria-controls="menu">Menu</button>
+      <ul class="menu" id="menu">
+        <li><a href="#sobre">About me</a></li>
+        <li><a href="#portafolio">Portfolio</a></li>
+        <li><a href="#experiencia">Experience</a></li>
+        <li><a href="#contacto">Contact</a></li>
+        <li><a class="idioma" href="../" hreflang="es" lang="es">Español</a></li>
+      </ul>
+    </nav>
+  </header>
+
+  <main id="contenido">
+    <div class="portada">
+      <picture>
+        <source media="(max-width: 760px)" srcset="../assets/img/portada-movil.jpg">
+        <img src="../assets/img/portada.jpg" width="2000" height="1125" fetchpriority="high" alt="3D view of the slope at Alto de Mulatos mud volcano, with the probability of flow passage in blue and the deposit outlined in orange">
+      </picture>
+      <div class="presentacion">
+        <h1>Emilio Hoyos</h1>
+        <p class="oficio">Forestry engineer and GIS specialist</p>
+        <p class="frase">I work in disaster risk management, land-use planning and environmental licensing. I do the analysis and, when it's needed, also the viewer, dashboard or script to repeat it.</p>
+        <a class="boton principal" href="#portafolio">See portfolio</a>
+      </div>
+    </div>
+    <div class="pie-imagen"><p class="contenedor">Alto de Mulatos mud volcano, Urabá, Colombia. Blue: modelled probability of flow passage. Orange: the mapped deposit.</p></div>
+
+    <section class="seccion" id="sobre" aria-labelledby="t-sobre">
+      <div class="contenedor sobre">
+        <div class="texto">
+          <h2 id="t-sobre">About me</h2>
+          <img class="foto" src="../assets/img/foto.jpg" width="200" height="200" alt="Emilio Hoyos">
+          <p>I'm a forestry engineer from Universidad Nacional de Colombia with a specialisation in GIS. I have worked for more than 15 years as a GIS professional and consultant, in both the public and private sectors.</p>
+          <p>In recent years I have focused on natural hazards (landslides, mud volcanoes, InSAR ground deformation) and on population and proximity analysis to decide where services are needed.</p>
+          <p>I have also worked in land-use planning, making maps for a municipal plan (PBOT) and for smaller development plans, and in environmental licensing, building the geodatabases that Colombia's licensing authority (ANLA) requires.</p>
+          <p>Analysis often ends up in a PDF or a printed map that is hard to update later. So I try to leave the process automated, plus an app that other people can query.</p>
+          <p>My CV is not published here. If you need it, <a href="mailto:ejhoyos@unal.edu.co?subject=CV%20request">ask me by email</a>.</p>
+        </div>
+        <div class="areas">
+          <div>
+            <h3>Spatial analysis</h3>
+            <p>Landslide hazard, vulnerability and risk, ground deformation and mud volcano flows. For the Urabá mud volcanoes, the probability of flow passage comes from simulating 300 paths per vent.</p>
+            <p class="herramientas">ArcGIS Pro · QGIS · PostgreSQL · Flow-Py · InSAR · LiDAR</p>
+          </div>
+          <div>
+            <h3>Development</h3>
+            <p>Viewers and dashboards in ArcGIS Online. When the widgets that come with Experience Builder are not enough, I build my own.</p>
+            <p class="herramientas">Experience Builder · React · TypeScript · Arcade</p>
+          </div>
+          <div>
+            <h3>Automation</h3>
+            <p>If a process will be repeated, I write it in Python. In the 3D mud volcano app, adding a volcano means putting it on a list and running the script again.</p>
+            <p class="herramientas">Python · arcpy · numpy · networkx · ArcGIS API for Python</p>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section class="seccion clara" id="portafolio" aria-labelledby="t-portafolio">
+      <div class="contenedor">
+        <h2 id="t-portafolio">Portfolio</h2>
+        <p class="entrada">Two of these projects are published and open without an account. The rest are for internal use, so I only describe them here.</p>
+        <div class="filtros" role="group" aria-label="Filter projects by topic">
+          <button data-tema="" aria-pressed="true">All</button>
+          <button data-tema="3d" aria-pressed="false">3D</button>
+          <button data-tema="tableros" aria-pressed="false">Dashboards</button>
+          <button data-tema="apps" aria-pressed="false">Web apps</button>
+          <button data-tema="analisis" aria-pressed="false">Analysis</button>
+          <button data-tema="territorio" aria-pressed="false">Planning and environment</button>
+        </div>
+        <p class="oculto-visual" id="estado-filtro" role="status"></p>
+        <ul class="galeria" id="lista-proyectos">
+          <li>Loading projects…</li>
+        </ul>
+        <noscript><p>Enable JavaScript to see the list of projects.</p></noscript>
+      </div>
+    </section>
+
+    <section class="seccion" id="experiencia" aria-labelledby="t-experiencia">
+      <div class="contenedor">
+        <h2 id="t-experiencia">Experience</h2>
+        <dl class="lista">
+          <div><dt>Universidad EAFIT</dt><dd>Mud diapirism hazard in Urabá: flow simulations, elevation model correction, validation against field data and geoportal publishing. Earlier, as a GIS consultant, migration to MAGNA-SIRGAS 2018 National Origin for geology projects and landslide runout models with Flow-Py.</dd></div>
+          <div><dt>Institución Universitaria Pascual Bravo</dt><dd>Demand projection to 2035, proximity analysis and site clustering, plus a dashboard to prioritise neighbourhoods that was checked in the field.</dd></div>
+          <div><dt>Universidad Nacional de Colombia</dt><dd>GIS analysis for environmental licensing projects (ANLA).</dd></div>
+          <div><dt>Instituto Tecnológico Metropolitano (ITM)</dt><dd>Geographic analysis and environmental support for contracts and agreements.</dd></div>
+          <div><dt>Reforestadora Integral de Antioquia</dt><dd>GIS for the company's environmental and forestry management.</dd></div>
+        </dl>
+        <h2 class="formacion">Education</h2>
+        <dl class="lista">
+          <div><dt>Specialisation in GIS</dt><dd>Universidad de San Buenaventura, 2009. Later completed four semesters of a master's in Geoinformatics, without the degree.</dd></div>
+          <div><dt>Forestry Engineering</dt><dd>Universidad Nacional de Colombia, 2006. Licensed forestry engineer.</dd></div>
+        </dl>
+      </div>
+    </section>
+  </main>
+
+  <footer class="contacto" id="contacto" aria-labelledby="t-contacto">
+    <div class="contenedor">
+      <h2 id="t-contacto">Contact</h2>
+      <p class="entrada">If you have a risk, planning or licensing project, tell me what data you have and what you need. I'll reply by email.</p>
+      <div class="acciones">
+        <a class="boton principal" href="mailto:ejhoyos@unal.edu.co?subject=GIS%20project%20proposal">Send an email</a>
+        <a class="boton borde" href="https://www.linkedin.com/in/TU-PERFIL" target="_blank" rel="noopener">LinkedIn</a>
+        <a class="boton borde" href="https://github.com/hoyosva81" target="_blank" rel="noopener">GitHub</a>
+      </div>
+      <p class="creditos">© <span id="anio-actual">2026</span> Emilio Hoyos. Basemaps and satellite imagery: Esri and its contributors.</p>
+    </div>
+  </footer>
+</body>
+</html>

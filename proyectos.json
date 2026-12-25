@@ -1,0 +1,293 @@
+[
+  {
+    "id": "volcanes-lodo-3d",
+    "anio": 2026,
+    "temas": [
+      "3d",
+      "apps"
+    ],
+    "titulo": {
+      "es": "Volcanes de lodo del Urabá en 3D",
+      "en": "Urabá mud volcanoes in 3D"
+    },
+    "descripcion": {
+      "es": "Una escena 3D por volcán (Las Changas, Alto de Mulatos, Cacahual y El Aburrido) con las bocas y la probabilidad de paso del flujo. Donde hubo vuelo LiDAR el terreno es de alta resolución; en los demás sitios se usa el terreno de Esri.",
+      "en": "One 3D scene per volcano (Las Changas, Alto de Mulatos, Cacahual and El Aburrido) showing the vents and the probability of flow passage. Where there was a LiDAR flight the terrain is high resolution; the other sites use Esri's terrain."
+    },
+    "herramientas": {
+      "es": [
+        "ArcGIS Online",
+        "Experience Builder",
+        "Escenas 3D",
+        "Python"
+      ],
+      "en": [
+        "ArcGIS Online",
+        "Experience Builder",
+        "3D scenes",
+        "Python"
+      ]
+    },
+    "enlace": "https://experience.arcgis.com/experience/0ee5dd64b3bd477090539102199a5915",
+    "imagen": "assets/img/volcanes-lodo-3d.jpg",
+    "alt": {
+      "es": "Vista 3D de Las Changas: ortofoto sobre relieve LiDAR, con las tres bocas del volcán de lodo señaladas junto al caserío",
+      "en": "3D view of Las Changas: orthophoto over LiDAR relief, with the three mud volcano vents marked next to the village"
+    },
+    "destacado": true
+  },
+  {
+    "id": "movimientos-masa",
+    "anio": 2026,
+    "temas": [
+      "tableros",
+      "apps"
+    ],
+    "titulo": {
+      "es": "Estudio de movimientos en masa · Antioquia 2024",
+      "en": "Landslide study · Antioquia 2024"
+    },
+    "descripcion": {
+      "es": "Visor público del estudio departamental de 2024. Al elegir un municipio aparece su ficha de riesgo, hecha con Arcade. La capa de riesgo tardaba mucho en dibujarse, así que la pasé a teselas vectoriales.",
+      "en": "Public viewer for the 2024 departmental study. Picking a municipality shows its risk profile, built with Arcade. The risk layer took too long to draw, so I moved it to vector tiles."
+    },
+    "herramientas": {
+      "es": [
+        "Experience Builder",
+        "Arcade",
+        "Teselas vectoriales",
+        "ArcGIS Pro"
+      ],
+      "en": [
+        "Experience Builder",
+        "Arcade",
+        "Vector tiles",
+        "ArcGIS Pro"
+      ]
+    },
+    "enlace": "https://experience.arcgis.com/experience/3a23d618c307494baf538e647920ae65",
+    "imagen": "assets/img/movimientos-masa.jpg",
+    "alt": {
+      "es": "Visor de movimientos en masa de Antioquia, con el mapa de riesgo y la ficha del municipio de Santa Bárbara",
+      "en": "Antioquia landslide viewer showing the risk map and the profile for the municipality of Santa Bárbara"
+    }
+  },
+  {
+    "id": "ordenamiento-territorial",
+    "anio": 2025,
+    "temas": [
+      "territorio"
+    ],
+    "titulo": {
+      "es": "Cartografía para ordenamiento territorial",
+      "en": "Maps for land-use planning"
+    },
+    "descripcion": {
+      "es": "Mapas de diagnóstico y formulación, urbanos y rurales, para un plan básico de ordenamiento territorial (PBOT): clasificación del suelo, tratamientos, densidades y suelo rural, entre otros. La entrega incluye geodatabases, diccionario de datos y metadatos.",
+      "en": "Urban and rural maps for the assessment and proposal stages of a municipal land-use plan (PBOT): land classification, urban treatments, densities and rural land, among others. Delivered with geodatabases, a data dictionary and metadata."
+    },
+    "herramientas": {
+      "es": [
+        "ArcGIS",
+        "Geodatabases",
+        "Diccionario de datos",
+        "Metadatos"
+      ],
+      "en": [
+        "ArcGIS",
+        "Geodatabases",
+        "Data dictionary",
+        "Metadata"
+      ]
+    },
+    "enlace": null,
+    "imagen": "assets/img/ordenamiento-territorial.jpg",
+    "alt": {
+      "es": "Mapa de densidades de una cabecera municipal, con polígonos en azul y los retiros de quebrada en verde oscuro",
+      "en": "Density map of a town, with blue polygons and stream buffers in dark green"
+    }
+  },
+  {
+    "id": "licenciamiento-ambiental",
+    "anio": 2026,
+    "temas": [
+      "territorio"
+    ],
+    "titulo": {
+      "es": "Base de datos ANLA para licenciamiento ambiental",
+      "en": "ANLA geodatabase for environmental licensing"
+    },
+    "descripcion": {
+      "es": "Geología, geomorfología, geotecnia y amenaza sísmica de un proyecto vial, organizadas en el modelo de datos de la ANLA y con sus metadatos. Los campos que quedaron sin diligenciar están explicados en la entrega.",
+      "en": "Geology, geomorphology, geotechnics and seismic hazard for a road project, organised in the data model of ANLA, Colombia's environmental licensing authority, with metadata. Any fields left blank are explained in the delivery."
+    },
+    "herramientas": {
+      "es": [
+        "ArcGIS Pro",
+        "Modelo de datos ANLA",
+        "MAGNA-SIRGAS",
+        "Metadatos ISO 19139"
+      ],
+      "en": [
+        "ArcGIS Pro",
+        "ANLA data model",
+        "MAGNA-SIRGAS",
+        "ISO 19139 metadata"
+      ]
+    },
+    "enlace": null,
+    "imagen": "assets/img/licenciamiento-ambiental.jpg",
+    "alt": {
+      "es": "Unidades geomorfológicas a los dos lados de un río, en colores sobre imagen satelital en grises",
+      "en": "Geomorphological units on both sides of a river, in colour over a grey satellite image"
+    }
+  },
+  {
+    "id": "deformacion-insar",
+    "anio": 2026,
+    "temas": [
+      "analisis",
+      "apps"
+    ],
+    "titulo": {
+      "es": "Deformación InSAR de volcanes de lodo",
+      "en": "InSAR deformation of mud volcanoes"
+    },
+    "descripcion": {
+      "es": "Consulta de la deformación del terreno en cinco volcanes de lodo, con series de tiempo por punto. Antes de la aplicación hubo que definir un estándar para los archivos y una base de datos que acepta fechas nuevas sin recargar todo.",
+      "en": "Ground deformation for five mud volcanoes, with time series per point. Before the app, I had to define a file standard and a database that takes new dates without reloading everything."
+    },
+    "herramientas": [
+      "InSAR",
+      "ArcGIS Pro",
+      "Python / arcpy",
+      "Experience Builder"
+    ],
+    "enlace": null,
+    "imagen": "assets/img/deformacion-insar.jpg",
+    "alt": {
+      "es": "Deformación del terreno en el volcán de lodo El Aburrido, en rojo y azul sobre imagen satelital en grises",
+      "en": "Ground deformation at El Aburrido mud volcano, in red and blue over a grey satellite image"
+    }
+  },
+  {
+    "id": "poblacion-distancias",
+    "anio": 2026,
+    "temas": [
+      "analisis"
+    ],
+    "titulo": {
+      "es": "Análisis espacial de población y distancias",
+      "en": "Spatial analysis of population and distance"
+    },
+    "descripcion": {
+      "es": "Ubicación de sedes de atención a la población frente a zonas de riesgo, a 10 y a 300 metros, y zonas desde donde se llega a pie a una sede (400, 600 y 1.200 metros). Incluye una proyección de demanda a diez años, la agrupación por cercanía de sedes que podrían consolidarse y un tablero para priorizar barrios.",
+      "en": "Location of service sites relative to risk zones, at 10 and 300 metres, and the areas within walking distance of a site (400, 600 and 1,200 metres). Includes a ten-year demand projection, proximity clustering of sites that could be consolidated, and a dashboard to prioritise neighbourhoods."
+    },
+    "herramientas": {
+      "es": [
+        "ArcGIS Pro",
+        "Análisis de proximidad",
+        "Análisis dasimétrico",
+        "Python"
+      ],
+      "en": [
+        "ArcGIS Pro",
+        "Proximity analysis",
+        "Dasymetric analysis",
+        "Python"
+      ]
+    },
+    "enlace": null,
+    "imagen": "assets/img/poblacion-distancias.jpg",
+    "alt": {
+      "es": "Mapa urbano en tonos azules con las zonas que quedan a 400, 600 y 1.200 metros a pie",
+      "en": "City map in shades of blue showing the areas within 400, 600 and 1,200 metres on foot"
+    }
+  },
+  {
+    "id": "storymap-estudios-riesgo",
+    "anio": 2026,
+    "temas": [
+      "apps"
+    ],
+    "titulo": {
+      "es": "StoryMap · Estudios de riesgo",
+      "en": "StoryMap · Risk studies"
+    },
+    "descripcion": {
+      "es": "Mejoras de lectura sobre un StoryMap institucional: corrección de textos, navegación en dos grupos, un solo glosario y botones para abrir los visores interactivos en lugar de mostrarlos dentro de la historia.",
+      "en": "Reading improvements to an institutional StoryMap: copy editing, navigation in two groups, a single glossary, and buttons that open the interactive viewers instead of embedding them in the story."
+    },
+    "herramientas": {
+      "es": [
+        "ArcGIS StoryMaps",
+        "Python (API de ArcGIS)",
+        "Diseño UX"
+      ],
+      "en": [
+        "ArcGIS StoryMaps",
+        "Python (ArcGIS API)",
+        "UX design"
+      ]
+    },
+    "enlace": null,
+    "imagen": "assets/img/storymap-estudios-riesgo.jpg",
+    "alt": {
+      "es": "Zonas inundables dibujadas en azul claro sobre una imagen satelital de la costa",
+      "en": "Flood-prone areas drawn in light blue over a satellite image of the coast"
+    }
+  },
+  {
+    "id": "estaciones-sama",
+    "anio": 2026,
+    "temas": [
+      "tableros"
+    ],
+    "titulo": {
+      "es": "Tablero de estaciones de monitoreo",
+      "en": "Monitoring stations dashboard"
+    },
+    "descripcion": {
+      "es": "Tablero de la red de estaciones de monitoreo. Al revisar la capa aparecieron estaciones sin geometría y registros de prueba, que quedaron documentados para corregirlos.",
+      "en": "Dashboard for the monitoring station network. Checking the layer turned up stations without geometry and test records, which were documented for correction."
+    },
+    "herramientas": [
+      "ArcGIS Dashboards",
+      "ArcGIS Online"
+    ],
+    "enlace": null,
+    "imagen": "assets/img/estaciones-sama.jpg",
+    "alt": {
+      "es": "Mapa de Antioquia con cuencas monitoreadas y estaciones limnigráficas y pluviográficas",
+      "en": "Map of Antioquia with monitored basins, stream gauges and rain gauges"
+    }
+  },
+  {
+    "id": "widgets-exb",
+    "anio": 2026,
+    "temas": [
+      "apps"
+    ],
+    "titulo": {
+      "es": "Widgets propios para Experience Builder",
+      "en": "Custom Experience Builder widgets"
+    },
+    "descripcion": {
+      "es": "Widgets en React y TypeScript para Experience Builder Developer. El más avanzado es una ficha morfométrica de volcanes conectada a la capa de monitoreo; todavía está en pruebas.",
+      "en": "React and TypeScript widgets for Experience Builder Developer. The most advanced one is a volcano morphometry card linked to the monitoring layer; it is still being tested."
+    },
+    "herramientas": [
+      "Experience Builder Developer",
+      "React",
+      "TypeScript",
+      "ArcGIS Maps SDK"
+    ],
+    "enlace": null,
+    "imagen": "assets/img/widgets-exb.jpg",
+    "alt": {
+      "es": "Mapa de elevación del volcán de lodo de Arboletes con el contorno de la base y los diámetros medidos",
+      "en": "Elevation map of the Arboletes mud volcano with the outline of its base and the measured diameters"
+    }
+  }
+]
